@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T07:16:38.821Z",
+  "updatedAt": "2026-11-28T19:48:30.378Z",
   "count": 27,
   "members": [
     {
@@ -53,12 +53,6 @@
       "avatar": "https://cdn.discordapp.com/avatars/281114190096367627/09ef15416102f65b8572303d4201b6af.png?size=256"
     },
     {
-      "name": "Ben Gerçek Sanal Gerçeklik Dons",
-      "role": null,
-      "roles": [],
-      "avatar": "https://cdn.discordapp.com/avatars/1391139744276283422/6e47fc573391575041f5d465070fd0eb.png?size=256"
-    },
-    {
       "name": "DRush",
       "role": null,
       "roles": [],
@@ -98,6 +92,12 @@
       "role": null,
       "roles": [],
       "avatar": "https://cdn.discordapp.com/avatars/264117914154565633/fe4b6edf6092390ce284303e894627fa.png?size=256"
+    },
+    {
+      "name": "I... I am real",
+      "role": null,
+      "roles": [],
+      "avatar": "https://cdn.discordapp.com/avatars/1391139744276283422/e577cbe8723401eece989b3b915556c0.png?size=256"
     },
     {
       "name": "İhsan, MSc",
@@ -168,7 +168,7 @@
       "roles": [
         "Üye"
       ],
-      "avatar": "https://cdn.discordapp.com/avatars/1543666490002374766/8d7456ea1c0103341fdf4611d5a5b8f9.png?size=256"
+      "avatar": "https://cdn.discordapp.com/avatars/1543666490002374766/a95b86b6cea4263b9c0f22f7a7ecf3dc.png?size=256"
     },
     {
       "name": "sayweer",
