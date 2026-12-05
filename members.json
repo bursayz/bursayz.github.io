@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T07:04:43.796Z",
-  "count": 27,
+  "updatedAt": "2026-12-05T20:12:10.958Z",
+  "count": 26,
   "members": [
     {
       "name": "! Asil10tr </>",
@@ -191,14 +191,6 @@
       "role": null,
       "roles": [],
       "avatar": "https://cdn.discordapp.com/avatars/624621801082978326/01b0195c21b5a7500c4654de1514e991.png?size=256"
-    },
-    {
-      "name": "yunuservices",
-      "role": "Üye",
-      "roles": [
-        "Üye"
-      ],
-      "avatar": "https://cdn.discordapp.com/avatars/1298241073784557631/e131bf0acc45e880001b585c6b748628.png?size=256"
     }
   ]
 }
